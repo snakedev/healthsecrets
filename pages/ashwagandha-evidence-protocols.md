@@ -393,6 +393,7 @@ Week 8–12: Full testosterone effects, peak exercise adaptation
 | 🌙 Evidence-Based Sleep Optimization | [View →](/healthsecrets/evidence-based-sleep-optimization/) |
 | 🧠 Mental Wellness Natural Toolkit | [View →](/healthsecrets/mental-wellness-natural-toolkit/) |
 | 📖 Full Ashwagandha Guide on HealthSecrets | [Read →](https://healthsecrets.com/natural-remedies/ashwagandha-complete-guide) |
+| 📋 Free Tools: Ashwagandha Protocol Tracker & Dosing Calculator | [Download →](https://www.notion.so/3e5493598b894b13b1d9a60f279a6b46) |
 
 ---
 
