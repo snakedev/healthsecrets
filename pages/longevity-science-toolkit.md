@@ -437,6 +437,7 @@ This repository is for educational purposes only. The information provided does 
 ## Further Reading
 
 - 🔗 [Longevity Secrets: Science-Backed Strategies to Live Longer](https://healthsecrets.com/longevity/longevity-secrets-science-backed-strategies-to-live-longer) — Comprehensive longevity strategies resource
+- 🔗 [HackedSelf](https://hackedself.com) — Evidence-first longevity blog auditing popular claims against actual trial data
 - 🔗 [Biohacker Stack: Longevity Protocols](/healthsecrets/biohacker-stack/) — Supplement stacks, sleep optimization, and biomarker tracking
 - 🔗 [Evidence-Based Supplements Database](/healthsecrets/evidence-based-supplements/) — Full supplement evidence database
 - 🔗 [Evidence-Based Sleep Optimization](/healthsecrets/evidence-based-sleep-optimization/) — Complete sleep protocols
